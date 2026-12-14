@@ -27,7 +27,7 @@ SLACK_APP_TOKEN = getenv("SLACK_APP_TOKEN")
 SLACK_CHANNELS = getenv("SLACK_CHANNELS")
 ADMINS = getenv("ADMINS").split(",")
 DATABASE_PATH = getenv("DATABASE_PATH", "database.json")
-INTERVAL_SECONDS = int(getenv("INTERVAL_SECONDS", "1800"))
+INTERVAL_SECONDS = int(getenv("INTERVAL_SECONDS", "600"))
 
 ADMINS = [admin.strip() for admin in ADMINS]
 

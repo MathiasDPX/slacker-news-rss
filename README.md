@@ -36,7 +36,7 @@ services:
       - .env
     environment:
       DATABASE_PATH: /data/database.json
-      INTERVAL_SECONDS: 1800
+      INTERVAL_SECONDS: 600
     volumes:
       - ./data:/data
 ```
